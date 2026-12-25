@@ -1,0 +1,55 @@
+MUSIC CREDITS — «چرا ژاپن چت‌جی‌پی‌تی خودشو نداره؟» (out/final.mp4)
+
+All music: Kevin MacLeod (incompetech.com), Creative Commons Attribution 4.0 (CC BY 4.0) — monetization allowed with attribution.
+License: https://creativecommons.org/licenses/by/4.0/ | https://incompetech.com/music/royalty-free/licenses/
+None of these tracks were used in the previous (model-collapse) video. Mixed ~22 dB under the narration (voice −15.5 LUFS, music bus −38 LUFS integrated), ducked under speech.
+
+01. 0:00.00 – 1:29.77  "Eastern Thought" — Kevin MacLeod
+    taken from track position 18.0s, fade-in 1.5s / fade-out 3.0s
+    mood: Hook + the number: Asian flute/strings, calm curiosity
+    source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastern%20Thought.mp3
+
+02. 1:26.77 – 4:30.39  "Ascending the Vale" — Kevin MacLeod
+    taken from track position 6.0s, fade-in 3.0s / fade-out 3.0s
+    mood: Why LLMs are expensive + Reason 1 money: Asian-tinged, steady, explanatory
+    source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3
+
+03. 4:27.39 – 7:39.85  "Healing" — Kevin MacLeod
+    taken from track position 20.0s, fade-in 3.0s / fade-out 3.0s
+    mood: Reason 2 culture + Reason 3 platforms: soft, reflective ambient
+    source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3
+
+04. 7:36.85 – 9:14.56  "Dreamy Flashback" — Kevin MacLeod
+    taken from track position 4.0s, fade-in 3.0s / fade-out 3.0s
+    mood: To be fair: Japan’s own models, METI admits lag: dreamy, gentle
+    source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamy%20Flashback.mp3
+
+05. 9:11.56 – 11:27.12  "Clear Air" — Kevin MacLeod
+    taken from track position 2.0s, fade-in 3.0s / fade-out 3.0s
+    mood: Bet 1 chips & robots: airy piano, slowly lifting
+    source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clear%20Air.mp3
+
+06. 11:24.12 – 13:31.45  "Ishikari Lore" — Kevin MacLeod
+    taken from track position 4.0s, fade-in 3.0s / fade-out 3.0s
+    mood: Bet 2 quantum: Japanese koto/flute colour, precise and patient
+    source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ishikari%20Lore.mp3
+
+07. 13:28.45 – 14:51.92  "Lasting Hope" — Kevin MacLeod
+    taken from track position 40.0s, fade-in 3.0s / fade-out 2.5s
+    mood: Ending + question + goodbye: warm, hopeful, gentle rise
+    source: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3
+
+SFX: all synthesized locally (soft swishes, ticks, pops, chimes) — no third-party samples, no license needed.
+
+YOUTUBE DESCRIPTION — paste as is:
+
+Music:
+"Eastern Thought" Kevin MacLeod (incompetech.com)
+"Ascending the Vale" Kevin MacLeod (incompetech.com)
+"Healing" Kevin MacLeod (incompetech.com)
+"Dreamy Flashback" Kevin MacLeod (incompetech.com)
+"Clear Air" Kevin MacLeod (incompetech.com)
+"Ishikari Lore" Kevin MacLeod (incompetech.com)
+"Lasting Hope" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
